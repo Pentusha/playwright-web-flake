@@ -2,27 +2,28 @@
   "comment": "This file is kept up to date via update.sh",
   "browsers": {
     "chromium": {
-      "revision": "1259",
-      "browserVersion": "160.0.8195.19",
+      "revision": "1260",
+      "browserVersion": "161.0.8219.4",
       "title": "Chrome for Testing"
     },
     "chromium-headless-shell": {
-      "revision": "1259",
-      "browserVersion": "160.0.8195.19",
+      "revision": "1260",
+      "browserVersion": "161.0.8219.4",
       "title": "Chrome Headless Shell"
     },
     "firefox": {
-      "revision": "1586",
-      "browserVersion": "162.0",
+      "revision": "1589",
+      "browserVersion": "162.0.1",
       "title": "Firefox"
     },
     "webkit": {
-      "revision": "2405",
+      "revision": "2413",
       "revisionOverrides": {
         "mac14": "2251",
         "mac14-arm64": "2251"
       },
       "browserVersion": "27.2",
+      "baseHash": "89ba57fa07876230a8da067603e79e30281af544",
       "title": "WebKit"
     },
     "ffmpeg": {
