@@ -1,33 +1,33 @@
 {
   "driver": {
-    "version": "1.66.0",
-    "hash": "sha256-4lEoJttmPOK6sva/0Pk1Vaib03ZXYeQEi39yAkma4PE=",
+    "version": "1.66.1",
+    "hash": "sha256-5cAfF19tW3CgEpExj0CPM2HYC/Mr3eLyknX3bN8c/hQ=",
     "npmDepsHashes": {
-      "": "sha256-3Ei3ALFqtD2UNvnXCAJaVXdgMAuoY/M0zEPzCMiWOyI="
+      "": "sha256-EPtcKJBgD7coBfIIj5GyeayH3dluWa9HkUcm2p2P/0c="
     }
   },
   "browsers": {
     "chromium": {
-      "x86_64-linux": "sha256-UkDj6U5nbAOSaN0iJ8IvoiiyPoAKSdMZEldeOa72d2U=",
-      "aarch64-linux": "sha256-395cca3yOC50CYqoRx5kAE2WB9fJ2ueQiFloSbJgCBM=",
-      "x86_64-darwin": "sha256-73ImbWgyYAnjDk4WL6FFn0BuliENFg5rxnY1Vq/YJFs=",
-      "aarch64-darwin": "sha256-xcx9ZtS5GNm1PAFraObhBQEPYykp1y0M2iZlwqgVQoI="
+      "x86_64-linux": "sha256-+WvEvuHW0N4mLBj6W4S/aOpHYQKZelA6hAMvm0H5nq8=",
+      "aarch64-linux": "sha256-gGNuybqVqeovunpVpa+dxIsIW7cImHiEdqnohJCl184=",
+      "x86_64-darwin": "sha256-W543dUR2KdvJQU17SJkiYFsSAnUqTVajcBf7ZHsxiOA=",
+      "aarch64-darwin": "sha256-qNcESJ1pNKZN6/VcS2zl/32yqTN7U1E8cVEm+PR1Kxw="
     },
     "chromium-headless-shell": {
-      "x86_64-linux": "sha256-lRkMpEapC7eRnq+o0PU9jK3HlVUTwuGasOhgQbNCxG4=",
-      "aarch64-linux": "sha256-1U5j5zVs1KWU98bujt34CqlS6BrXXqP/RYdJMgyDj+U=",
-      "x86_64-darwin": "sha256-jybpUg0MrLhkTgqlHbS3N7z2wfCTCV6nhGGIUQc5CCY=",
-      "aarch64-darwin": "sha256-okHyrlc1TNC1PRRO7ooibPUEOH+JKGdh+X5NbY+oAv8="
+      "x86_64-linux": "sha256-kGQaXNm/B7d/oaRlcJixfL9LZDy+YG1G8PBjDF61THA=",
+      "aarch64-linux": "sha256-9TJMSLAYlfJEJWhNDpRo/N/ImHF9to0W0Vrmbk/l/w8=",
+      "x86_64-darwin": "sha256-vPpFUFkN79grc0pslidCCKJYCuUMhn4MdOxLE92Eq+s=",
+      "aarch64-darwin": "sha256-RBm2Y0/3Q023tkelC9s4IX896LN35d4Qyuyhab+JBUk="
     },
     "firefox": {
-      "x86_64-linux": "sha256-eyieYEqazZ2TZ4E5K6jOtn7KdSmr3UjHuvWIe4ZzvUM=",
-      "aarch64-linux": "sha256-6t24u8wrFczXlxXkvPMIoaseoWuhQ3eCehwtNxvq1lA=",
-      "x86_64-darwin": "sha256-TYdCWmbSg6Y6qyu/u11G8MB2cDEn6GZtptk/KNmBjQM=",
-      "aarch64-darwin": "sha256-+ztRB17sVfpNV3QyKA1dRwBM7EWFSwCbji5VI3dOUis="
+      "x86_64-linux": "sha256-5KTSM77PIJFtRtNX7Um6rrOqxqvaIlDlrWH2KWizbvA=",
+      "aarch64-linux": "sha256-EAPpmGlfdFr1TjB8cdFoZo95hABxejyi79DUSTK4QCw=",
+      "x86_64-darwin": "sha256-eCzXAVnzBnw1usGxO+oXZrnPa1jBhB3R/TgjdRImUrA=",
+      "aarch64-darwin": "sha256-ZksoMusFlMS0i60but+ugMf5gTjBqoSaFHeC/OyhkK4="
     },
     "webkit": {
-      "x86_64-linux": "sha256-qaRXr47w7c+1dye4dDyiWulF+/mkKO/+DqZhCihsz1s=",
-      "aarch64-linux": "sha256-YEwQPyZAoI8Sty+/vB44IuWyzTqGLtT6TCrCIjequD8=",
+      "x86_64-linux": "sha256-sv9h2fqSwfQMW9/RuSjqkVlr0/Pw6hQSg7ZBTLhWVFI=",
+      "aarch64-linux": "sha256-4e+iBfuWmQpJJ5Vx5wiqhHnyiaQQ26ZQRUyHByi/uf4=",
       "x86_64-darwin": "sha256-zmxdNdptFJ+8sad6HICoJRNsVNdQ0j4kKKCPX9YsBE8=",
       "aarch64-darwin": "sha256-AbDHuUg8jLNPWur6hieDdY8Kc2+PmlXRJGD46yujam4="
     },
@@ -48,8 +48,8 @@
     }
   },
   "mcp": {
-    "version": "0.0.87",
-    "hash": "sha256-kYh099EgKnF9q+utAeKRwjdH4brJLiRWy3sn54ccODU=",
-    "npmDepsHash": "sha256-BT7SSz54Vh6gVIdQPjGSPf7VPQK943Vey6zRfp14nhM="
+    "version": "0.0.88",
+    "hash": "sha256-MWWhtazf8dG/IIKO89TmRvX5JzKlFR7uGfGn6h3WEbE=",
+    "npmDepsHash": "sha256-ciBULdE88KtI85JPDyH4omxTk4La/9HHtJeeiJQsrIw="
   }
 }
