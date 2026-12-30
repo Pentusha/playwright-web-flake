@@ -39,12 +39,12 @@
     }
   },
   "obscura": {
-    "version": "0.2.9",
+    "version": "0.3.0",
     "hashes": {
-      "x86_64-linux": "sha256-AURlDfab0jsaLjMhoRkUKRR8ID7QRnILYahD5nt7rXg=",
-      "aarch64-linux": "sha256-szbwraApJPrxHPug7+3cfCvcIuf7a78AdDSh52srAss=",
-      "x86_64-darwin": "sha256-u0mcS/Ks5ijnpZEE2zTygIHVeIz2JeZ3DWEb7cQb73A=",
-      "aarch64-darwin": "sha256-rZelV0CAKEBYEYsKTXO2ShMaxwvahRjdAJXHd24Sg90="
+      "x86_64-linux": "sha256-dG7cwJzV3LXzU9KERZ5i24KITxrIO2bh8T1Anajb88w=",
+      "aarch64-linux": "sha256-9OCeEarJUQh8/wfDIB+xIugz9ZkRtIIh2IOZvxsMzBg=",
+      "x86_64-darwin": "sha256-o1NxbFg0gMVBsVmQeD3LZzQsvVbBO4XroiFWmnvpeW8=",
+      "aarch64-darwin": "sha256-pCsZULmL17CWEP9adgoCw/1RlnrZH1fmwMWrSQlesPo="
     }
   },
   "mcp": {
